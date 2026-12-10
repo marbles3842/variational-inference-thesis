@@ -8,6 +8,7 @@ checkpoints
 debug/
 *.sh
 *.png
+!pics/*.png
 *.msgpack
 *.npy
 *.csv
